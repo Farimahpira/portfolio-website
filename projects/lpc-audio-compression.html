@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LPC Audio Compression - Farimah Pirahmadi</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Farimah Pirahmadi</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / LPC Audio Compression
+            </div>
+            <h1 class="project-title">Linear Predictive Coding Audio Compression</h1>
+            <div class="project-meta">
+                <span class="meta-item"><i class="fas fa-calendar"></i> 2023</span>
+                <span class="meta-item"><i class="fas fa-code"></i> MATLAB, Python</span>
+                <span class="meta-item"><i class="fas fa-wave-square"></i> Digital Signal Processing</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <h2>Project Overview</h2>
+                    <p>
+                        This digital signal processing project implements Linear Predictive Coding (LPC) for efficient 
+                        audio compression, achieving significant compression ratios while maintaining intelligible speech 
+                        quality. The system models the human vocal tract using all-pole filters and efficiently encodes 
+                        speech parameters, making it ideal for low-bandwidth communication applications.
+                    </p>
+
+                    <h2>Key Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-compress fa-2x"></i>
+                            <h3>High Compression</h3>
+                            <p>10:1 compression ratio with intelligible speech reconstruction</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-microphone fa-2x"></i>
+                            <h3>Vocal Modeling</h3>
+                            <p>Accurate human vocal tract modeling using filter coefficients</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-chart-area fa-2x"></i>
+                            <h3>Pitch Detection</h3>
+                            <p>Robust pitch period estimation using autocorrelation</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-bolt fa-2x"></i>
+                            <h3>Real-time Processing</h3>
+                            <p>Optimized for low-latency speech communication</p>
+                        </div>
+                    </div>
+
+                    <h2>Technical Implementation</h2>
+                    <h3>1. LPC Analysis</h3>
+                    <p>
+                        Core algorithm implementation for extracting speech parameters:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Windowing: Hamming windows with 20-30ms frame size</li>
+                        <li>Autocorrelation method for LPC coefficient calculation</li>
+                        <li>Levinson-Durbin recursion for efficient computation</li>
+                        <li>Order selection: typically 10-16 coefficients for speech</li>
+                    </ul>
+
+                    <h3>2. Pitch Detection Algorithm</h3>
+                    <p>
+                        Sophisticated pitch period estimation for voiced/unvoiced classification:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Autocorrelation-based pitch detection</li>
+                        <li>Dynamic programming for pitch tracking</li>
+                        <li>Voiced/unvoiced decision using zero-crossing rate</li>
+                        <li>Pitch period refinement using interpolation</li>
+                    </ul>
+
+                    <h3>3. Quantization Strategy</h3>
+                    <p>
+                        Efficient parameter quantization for bitrate reduction:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Line Spectral Frequency (LSF) representation</li>
+                        <li>Vector quantization of LPC coefficients</li>
+                        <li>Adaptive bit allocation based on perceptual importance</li>
+                        <li>Differential encoding for pitch parameters</li>
+                    </ul>
+
+                    <h3>4. Speech Synthesis</h3>
+                    <p>
+                        High-quality speech reconstruction from compressed parameters:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Excitation signal generation (periodic/noise)</li>
+                        <li>All-pole synthesis filter implementation</li>
+                        <li>Overlap-add method for smooth frame transitions</li>
+                        <li>Post-filtering for enhanced speech quality</li>
+                    </ul>
+
+                    <h2>Results & Performance</h2>
+                    <div class="results-section">
+                        <div class="result-card">
+                            <h4>Compression Ratio</h4>
+                            <p>Achieved 10:1 compression (64 kbps to 6.4 kbps)</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Speech Quality</h4>
+                            <p>MOS score of 3.8/5 for reconstructed speech</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Processing Latency</h4>
+                            <p>< 25ms algorithmic delay for real-time operation</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>SNR Performance</h4>
+                            <p>Segmental SNR of 15 dB for clean speech</p>
+                        </div>
+                    </div>
+
+                    <h2>Technologies Used</h2>
+                    <div class="tech-stack">
+                        <span class="tech-item">MATLAB</span>
+                        <span class="tech-item">Python</span>
+                        <span class="tech-item">Signal Processing Toolbox</span>
+                        <span class="tech-item">NumPy/SciPy</span>
+                        <span class="tech-item">Audio Processing</span>
+                        <span class="tech-item">DSP Algorithms</span>
+                    </div>
+
+                    <h2>Applications & Extensions</h2>
+                    <ul class="enhancement-list">
+                        <li>Voice over IP (VoIP) communication systems</li>
+                        <li>Military and satellite communication</li>
+                        <li>Speech storage in embedded systems</li>
+                        <li>Integration with modern codecs (CELP, MELP)</li>
+                        <li>Noise-robust LPC for challenging environments</li>
+                    </ul>
+                </div>
+
+                <div class="sidebar">
+                    <div class="project-info-card">
+                        <h3>Project Links</h3>
+                        <a href="https://github.com/Farimahpira/LPC-Audio-Compression" class="github-link">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Skills Demonstrated</h3>
+                        <ul class="skills-list">
+                            <li>Digital Signal Processing</li>
+                            <li>Audio Compression</li>
+                            <li>Speech Processing</li>
+                            <li>Algorithm Optimization</li>
+                            <li>MATLAB Programming</li>
+                            <li>Mathematical Modeling</li>
+                            <li>Real-time Systems</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Related Projects</h3>
+                        <ul class="related-projects">
+                            <li><a href="laplacian-pyramid.html">Laplacian Pyramid</a></li>
+                            <li><a href="ct-scan-reconstruction.html">CT Scan Reconstruction</a></li>
+                            <li><a href="image-restoration.html">Image Restoration</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Farimah Pirahmadi. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

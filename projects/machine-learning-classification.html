@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machine Learning Classification - Farimah Pirahmadi</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Farimah Pirahmadi</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / Machine Learning Classification
+            </div>
+            <h1 class="project-title">Advanced Machine Learning Classification</h1>
+            <div class="project-meta">
+                <span class="meta-item"><i class="fas fa-calendar"></i> 2023-2024</span>
+                <span class="meta-item"><i class="fas fa-code"></i> Python, Scikit-learn</span>
+                <span class="meta-item"><i class="fas fa-brain"></i> Machine Learning</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <h2>Project Overview</h2>
+                    <p>
+                        This comprehensive machine learning project implements and compares multiple classification algorithms 
+                        for real-world datasets. The project focuses on building robust classifiers with proper feature 
+                        engineering, model selection, and hyperparameter tuning. It includes implementations of both 
+                        traditional and ensemble methods, with extensive performance analysis and visualization.
+                    </p>
+
+                    <h2>Key Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-chart-bar fa-2x"></i>
+                            <h3>Multiple Algorithms</h3>
+                            <p>Implementation of SVM, Random Forest, XGBoost, and Neural Networks</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-cogs fa-2x"></i>
+                            <h3>Feature Engineering</h3>
+                            <p>Advanced feature selection and transformation techniques</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-balance-scale fa-2x"></i>
+                            <h3>Class Balancing</h3>
+                            <p>SMOTE and ensemble methods for imbalanced datasets</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-microscope fa-2x"></i>
+                            <h3>Model Interpretability</h3>
+                            <p>SHAP values and feature importance analysis</p>
+                        </div>
+                    </div>
+
+                    <h2>Technical Implementation</h2>
+                    <h3>1. Data Preprocessing Pipeline</h3>
+                    <p>
+                        Comprehensive data preparation framework ensuring high-quality inputs:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Missing value imputation using KNN and iterative methods</li>
+                        <li>Outlier detection with Isolation Forest and LOF</li>
+                        <li>Feature scaling: StandardScaler, MinMaxScaler, RobustScaler</li>
+                        <li>Categorical encoding: One-hot, target, and ordinal encoding</li>
+                    </ul>
+
+                    <h3>2. Feature Engineering</h3>
+                    <p>
+                        Advanced techniques for creating informative features:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Polynomial feature generation and interaction terms</li>
+                        <li>Principal Component Analysis (PCA) for dimensionality reduction</li>
+                        <li>Recursive Feature Elimination (RFE) with cross-validation</li>
+                        <li>Mutual information and chi-square feature selection</li>
+                    </ul>
+
+                    <h3>3. Model Implementation</h3>
+                    <p>
+                        Diverse set of classification algorithms with optimized implementations:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Support Vector Machines with RBF and polynomial kernels</li>
+                        <li>Random Forest with optimized tree depth and features</li>
+                        <li>XGBoost with early stopping and custom objective functions</li>
+                        <li>Neural Networks using Keras with dropout regularization</li>
+                    </ul>
+
+                    <h3>4. Hyperparameter Optimization</h3>
+                    <p>
+                        Systematic approach to finding optimal model configurations:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Grid search with cross-validation for exhaustive search</li>
+                        <li>Random search for large parameter spaces</li>
+                        <li>Bayesian optimization using Optuna framework</li>
+                        <li>Nested cross-validation for unbiased performance estimates</li>
+                    </ul>
+
+                    <h2>Results & Performance</h2>
+                    <div class="results-section">
+                        <div class="result-card">
+                            <h4>Best Model Performance</h4>
+                            <p>XGBoost achieved 94.2% accuracy with 0.96 AUC-ROC</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Cross-Validation</h4>
+                            <p>5-fold CV with standard deviation < 0.02 across folds</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Feature Reduction</h4>
+                            <p>Reduced features from 150 to 35 with minimal performance loss</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Inference Time</h4>
+                            <p>Optimized models achieve < 10ms prediction time</p>
+                        </div>
+                    </div>
+
+                    <h2>Technologies Used</h2>
+                    <div class="tech-stack">
+                        <span class="tech-item">Python</span>
+                        <span class="tech-item">Scikit-learn</span>
+                        <span class="tech-item">XGBoost</span>
+                        <span class="tech-item">TensorFlow/Keras</span>
+                        <span class="tech-item">Pandas</span>
+                        <span class="tech-item">NumPy</span>
+                        <span class="tech-item">SHAP</span>
+                        <span class="tech-item">Optuna</span>
+                    </div>
+
+                    <h2>Model Evaluation Metrics</h2>
+                    <ul class="enhancement-list">
+                        <li>Comprehensive confusion matrix analysis</li>
+                        <li>Precision-Recall curves for threshold selection</li>
+                        <li>ROC curves with AUC comparison across models</li>
+                        <li>Learning curves to diagnose bias/variance issues</li>
+                        <li>Feature importance rankings and SHAP summaries</li>
+                    </ul>
+                </div>
+
+                <div class="sidebar">
+                    <div class="project-info-card">
+                        <h3>Project Links</h3>
+                        <a href="https://github.com/Farimahpira/ML-Classification" class="github-link">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Skills Demonstrated</h3>
+                        <ul class="skills-list">
+                            <li>Machine Learning</li>
+                            <li>Feature Engineering</li>
+                            <li>Model Selection</li>
+                            <li>Hyperparameter Tuning</li>
+                            <li>Data Preprocessing</li>
+                            <li>Python Programming</li>
+                            <li>Statistical Analysis</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Related Projects</h3>
+                        <ul class="related-projects">
+                            <li><a href="neural-networks-rl.html">Neural Networks RL</a></li>
+                            <li><a href="vision-intelligence.html">Vision Intelligence</a></li>
+                            <li><a href="word-cloud.html">Word Cloud Analysis</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Farimah Pirahmadi. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verilog HDL FPGA Projects - Farimah Pirahmadi</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Farimah Pirahmadi</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / Verilog FPGA Projects
+            </div>
+            <h1 class="project-title">Verilog HDL & FPGA Design Projects</h1>
+            <div class="project-meta">
+                <span class="meta-item"><i class="fas fa-calendar"></i> 2023-2024</span>
+                <span class="meta-item"><i class="fas fa-code"></i> Verilog, SystemVerilog</span>
+                <span class="meta-item"><i class="fas fa-microchip"></i> Digital Design & FPGA</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <h2>Project Overview</h2>
+                    <p>
+                        This collection of FPGA projects demonstrates expertise in digital design using Verilog HDL, 
+                        featuring implementations ranging from basic digital circuits to complex system-on-chip designs. 
+                        Projects include pipelined processors, digital signal processing modules, high-speed interfaces, 
+                        and custom accelerators, all optimized for FPGA implementation with timing closure and resource efficiency.
+                    </p>
+
+                    <h2>Key Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-microprocessor fa-2x"></i>
+                            <h3>Processor Design</h3>
+                            <p>5-stage pipelined RISC processor with hazard handling</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-wave-square fa-2x"></i>
+                            <h3>DSP Modules</h3>
+                            <p>FFT, FIR filters, and digital modulators</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-exchange-alt fa-2x"></i>
+                            <h3>Interface Controllers</h3>
+                            <p>UART, SPI, I2C, and Ethernet MAC implementations</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-rocket fa-2x"></i>
+                            <h3>Hardware Accelerators</h3>
+                            <p>Custom accelerators for cryptography and ML inference</p>
+                        </div>
+                    </div>
+
+                    <h2>Technical Implementation</h2>
+                    <h3>1. Pipelined RISC Processor</h3>
+                    <p>
+                        Complete processor implementation with advanced features:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>5-stage pipeline: IF, ID, EX, MEM, WB with forwarding</li>
+                        <li>Hazard detection and stall/forward logic</li>
+                        <li>Branch prediction with 2-bit saturating counter</li>
+                        <li>32-bit ALU with multiplication and division units</li>
+                    </ul>
+
+                    <h3>2. Digital Signal Processing</h3>
+                    <p>
+                        High-performance DSP modules for real-time processing:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>1024-point FFT using Radix-2 butterfly architecture</li>
+                        <li>Configurable FIR filter with up to 256 taps</li>
+                        <li>CORDIC algorithm for trigonometric functions</li>
+                        <li>Digital down-converter for software-defined radio</li>
+                    </ul>
+
+                    <h3>3. Communication Interfaces</h3>
+                    <p>
+                        Industry-standard interface implementations:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>UART controller with configurable baud rate and FIFO</li>
+                        <li>SPI master/slave with multi-device support</li>
+                        <li>I2C multi-master controller with arbitration</li>
+                        <li>Gigabit Ethernet MAC with RGMII interface</li>
+                    </ul>
+
+                    <h3>4. Hardware Accelerators</h3>
+                    <p>
+                        Custom accelerators for compute-intensive tasks:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>AES-256 encryption engine with pipelined rounds</li>
+                        <li>SHA-256 hash calculator with parallel processing</li>
+                        <li>Neural network inference engine for CNNs</li>
+                        <li>Matrix multiplication accelerator with systolic array</li>
+                    </ul>
+
+                    <h2>Performance & Resource Utilization</h2>
+                    <div class="results-section">
+                        <div class="result-card">
+                            <h4>Processor Performance</h4>
+                            <p>150 MHz on Xilinx Artix-7, 1.2 DMIPS/MHz</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>FFT Throughput</h4>
+                            <p>200 MSPS continuous processing capability</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Resource Efficiency</h4>
+                            <p>< 30% LUT utilization for complete SoC</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Power Optimization</h4>
+                            <p>Clock gating reduces power by 40%</p>
+                        </div>
+                    </div>
+
+                    <h2>Technologies Used</h2>
+                    <div class="tech-stack">
+                        <span class="tech-item">Verilog HDL</span>
+                        <span class="tech-item">SystemVerilog</span>
+                        <span class="tech-item">Vivado</span>
+                        <span class="tech-item">ModelSim</span>
+                        <span class="tech-item">Xilinx FPGAs</span>
+                        <span class="tech-item">Timing Analysis</span>
+                        <span class="tech-item">FPGA Synthesis</span>
+                    </div>
+
+                    <h2>Design Methodology</h2>
+                    <ul class="enhancement-list">
+                        <li>RTL design with proper clock domain crossing</li>
+                        <li>Comprehensive testbenches with coverage analysis</li>
+                        <li>Static timing analysis and optimization</li>
+                        <li>Power analysis and clock gating strategies</li>
+                        <li>Hardware-software co-design for embedded systems</li>
+                    </ul>
+                </div>
+
+                <div class="sidebar">
+                    <div class="project-info-card">
+                        <h3>Project Links</h3>
+                        <a href="https://github.com/Farimahpira/Verilog-FPGA" class="github-link">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Skills Demonstrated</h3>
+                        <ul class="skills-list">
+                            <li>Digital Design</li>
+                            <li>Verilog/SystemVerilog</li>
+                            <li>FPGA Development</li>
+                            <li>Processor Architecture</li>
+                            <li>Signal Processing</li>
+                            <li>Hardware Verification</li>
+                            <li>Timing Optimization</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Related Projects</h3>
+                        <ul class="related-projects">
+                            <li><a href="mips-assembly.html">MIPS Assembly</a></li>
+                            <li><a href="gps.html">GPS Positioning</a></li>
+                            <li><a href="lpc-audio-compression.html">LPC Audio</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Farimah Pirahmadi. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

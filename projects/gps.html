@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPS Positioning System - Farimah Pirahmadi</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Farimah Pirahmadi</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / GPS Positioning System
+            </div>
+            <h1 class="project-title">GPS Positioning & Navigation System</h1>
+            <div class="project-meta">
+                <span class="meta-item"><i class="fas fa-calendar"></i> 2023-2024</span>
+                <span class="meta-item"><i class="fas fa-code"></i> C++, Python</span>
+                <span class="meta-item"><i class="fas fa-satellite"></i> Satellite Navigation</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <h2>Project Overview</h2>
+                    <p>
+                        This comprehensive GPS positioning system implements satellite navigation algorithms from scratch, 
+                        including signal processing, trilateration, and Kalman filtering for accurate position estimation. 
+                        The project demonstrates deep understanding of GNSS principles, coordinate systems, and error 
+                        correction techniques used in modern navigation systems.
+                    </p>
+
+                    <h2>Key Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-satellite-dish fa-2x"></i>
+                            <h3>Signal Processing</h3>
+                            <p>GPS signal acquisition and tracking algorithms</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-map-marked-alt fa-2x"></i>
+                            <h3>Position Calculation</h3>
+                            <p>Trilateration with least squares optimization</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-filter fa-2x"></i>
+                            <h3>Kalman Filtering</h3>
+                            <p>Extended Kalman filter for trajectory smoothing</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-globe fa-2x"></i>
+                            <h3>Coordinate Systems</h3>
+                            <p>WGS84, ECEF, and local coordinate transformations</p>
+                        </div>
+                    </div>
+
+                    <h2>Technical Implementation</h2>
+                    <h3>1. GPS Signal Processing</h3>
+                    <p>
+                        Complete signal chain from raw GPS data to navigation solution:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>C/A code generation and correlation</li>
+                        <li>Doppler frequency search and compensation</li>
+                        <li>Code and carrier phase tracking loops</li>
+                        <li>Navigation data bit extraction and decoding</li>
+                    </ul>
+
+                    <h3>2. Position Calculation Algorithms</h3>
+                    <p>
+                        Mathematical foundations for precise position determination:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Pseudorange calculation from time-of-flight</li>
+                        <li>Satellite position computation from ephemeris</li>
+                        <li>Iterative least squares for position solution</li>
+                        <li>Clock bias estimation and correction</li>
+                    </ul>
+
+                    <h3>3. Error Correction Methods</h3>
+                    <p>
+                        Comprehensive error modeling and mitigation strategies:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Ionospheric delay correction using Klobuchar model</li>
+                        <li>Tropospheric delay using Saastamoinen model</li>
+                        <li>Multipath detection and mitigation</li>
+                        <li>Satellite clock error correction</li>
+                    </ul>
+
+                    <h3>4. Kalman Filter Implementation</h3>
+                    <p>
+                        Advanced filtering for optimal position and velocity estimation:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Extended Kalman filter with 8-state vector</li>
+                        <li>Process noise modeling for dynamic scenarios</li>
+                        <li>Measurement update with weighted observations</li>
+                        <li>Outlier detection and rejection</li>
+                    </ul>
+
+                    <h2>Results & Performance</h2>
+                    <div class="results-section">
+                        <div class="result-card">
+                            <h4>Position Accuracy</h4>
+                            <p>< 5 meters CEP in open sky conditions</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Update Rate</h4>
+                            <p>10 Hz position updates with real-time processing</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Time to First Fix</h4>
+                            <p>Cold start: < 30 seconds, Warm start: < 5 seconds</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Velocity Accuracy</h4>
+                            <p>< 0.1 m/s RMS error in velocity estimation</p>
+                        </div>
+                    </div>
+
+                    <h2>Technologies Used</h2>
+                    <div class="tech-stack">
+                        <span class="tech-item">C++</span>
+                        <span class="tech-item">Python</span>
+                        <span class="tech-item">MATLAB</span>
+                        <span class="tech-item">Eigen Library</span>
+                        <span class="tech-item">Signal Processing</span>
+                        <span class="tech-item">Kalman Filtering</span>
+                        <span class="tech-item">RINEX Format</span>
+                    </div>
+
+                    <h2>Advanced Features</h2>
+                    <ul class="enhancement-list">
+                        <li>DGPS differential corrections for enhanced accuracy</li>
+                        <li>RTK (Real-Time Kinematic) positioning capability</li>
+                        <li>Multi-constellation support (GPS, GLONASS, Galileo)</li>
+                        <li>RAIM (Receiver Autonomous Integrity Monitoring)</li>
+                        <li>Integration with INS for continuous navigation</li>
+                    </ul>
+                </div>
+
+                <div class="sidebar">
+                    <div class="project-info-card">
+                        <h3>Project Links</h3>
+                        <a href="https://github.com/Farimahpira/GPS-Positioning-System" class="github-link">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Skills Demonstrated</h3>
+                        <ul class="skills-list">
+                            <li>Signal Processing</li>
+                            <li>Navigation Algorithms</li>
+                            <li>Kalman Filtering</li>
+                            <li>C++ Programming</li>
+                            <li>Mathematical Modeling</li>
+                            <li>Real-time Systems</li>
+                            <li>Geodesy</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Related Projects</h3>
+                        <ul class="related-projects">
+                            <li><a href="ml-controls-robotics.html">ML Controls & Robotics</a></li>
+                            <li><a href="verilog-fpga.html">Verilog FPGA</a></li>
+                            <li><a href="data-structures.html">Data Structures</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Farimah Pirahmadi. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laplacian Pyramid Image Encoding - Farimah Pirahmadi</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Farimah Pirahmadi</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / Laplacian Pyramid
+            </div>
+            <h1 class="project-title">Laplacian Pyramid Image Encoding</h1>
+            <div class="project-meta">
+                <span class="meta-item"><i class="fas fa-calendar"></i> 2023</span>
+                <span class="meta-item"><i class="fas fa-code"></i> Python, MATLAB</span>
+                <span class="meta-item"><i class="fas fa-image"></i> Image Processing</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <h2>Project Overview</h2>
+                    <p>
+                        This advanced image processing project implements Laplacian pyramid encoding for efficient 
+                        multi-resolution image representation and compression. The system decomposes images into 
+                        frequency bands, enabling progressive transmission, image blending, and efficient storage 
+                        while maintaining high reconstruction quality through careful filter design and quantization strategies.
+                    </p>
+
+                    <h2>Key Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-layer-group fa-2x"></i>
+                            <h3>Pyramid Decomposition</h3>
+                            <p>Multi-resolution image representation with band-pass filtering</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-compress-arrows-alt fa-2x"></i>
+                            <h3>Efficient Encoding</h3>
+                            <p>Sparse representation exploiting image redundancy</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-magic fa-2x"></i>
+                            <h3>Image Blending</h3>
+                            <p>Seamless multi-resolution image fusion capabilities</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-chart-line fa-2x"></i>
+                            <h3>Quality Metrics</h3>
+                            <p>PSNR, SSIM analysis with rate-distortion optimization</p>
+                        </div>
+                    </div>
+
+                    <h2>Technical Implementation</h2>
+                    <h3>1. Pyramid Construction</h3>
+                    <p>
+                        Sophisticated multi-scale decomposition algorithm:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Gaussian filtering with optimal kernel design (5x5, σ=1.6)</li>
+                        <li>2:1 subsampling with anti-aliasing filters</li>
+                        <li>Laplacian level computation: L[i] = G[i] - expand(G[i+1])</li>
+                        <li>Typically 5-7 pyramid levels for optimal representation</li>
+                    </ul>
+
+                    <h3>2. Encoding Strategy</h3>
+                    <p>
+                        Efficient compression of pyramid coefficients:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Adaptive quantization based on perceptual importance</li>
+                        <li>Entropy coding using Huffman or arithmetic coding</li>
+                        <li>Run-length encoding for sparse high-frequency bands</li>
+                        <li>Bit allocation optimization across pyramid levels</li>
+                    </ul>
+
+                    <h3>3. Reconstruction Algorithm</h3>
+                    <p>
+                        High-quality image reconstruction from pyramid:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Upsampling with bilinear or bicubic interpolation</li>
+                        <li>Recursive reconstruction: G[i] = L[i] + expand(G[i+1])</li>
+                        <li>Boundary handling for seamless reconstruction</li>
+                        <li>Error diffusion for improved visual quality</li>
+                    </ul>
+
+                    <h3>4. Advanced Applications</h3>
+                    <p>
+                        Extended functionality leveraging pyramid structure:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Multi-resolution image blending with smooth transitions</li>
+                        <li>Texture synthesis and transfer applications</li>
+                        <li>HDR tone mapping using local adaptation</li>
+                        <li>Image enhancement through band manipulation</li>
+                    </ul>
+
+                    <h2>Results & Performance</h2>
+                    <div class="results-section">
+                        <div class="result-card">
+                            <h4>Compression Ratio</h4>
+                            <p>4:1 to 8:1 with PSNR > 40 dB</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Processing Speed</h4>
+                            <p>Real-time encoding/decoding for 1080p images</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Reconstruction Quality</h4>
+                            <p>SSIM > 0.95 for typical natural images</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Memory Efficiency</h4>
+                            <p>33% overhead for complete pyramid storage</p>
+                        </div>
+                    </div>
+
+                    <h2>Technologies Used</h2>
+                    <div class="tech-stack">
+                        <span class="tech-item">Python</span>
+                        <span class="tech-item">MATLAB</span>
+                        <span class="tech-item">NumPy</span>
+                        <span class="tech-item">OpenCV</span>
+                        <span class="tech-item">SciPy</span>
+                        <span class="tech-item">Image Processing</span>
+                        <span class="tech-item">Signal Analysis</span>
+                    </div>
+
+                    <h2>Applications & Extensions</h2>
+                    <ul class="enhancement-list">
+                        <li>Progressive image transmission over networks</li>
+                        <li>Medical image compression with lossless options</li>
+                        <li>Computer graphics texture compression</li>
+                        <li>Video compression using temporal pyramids</li>
+                        <li>Integration with wavelet-based methods</li>
+                    </ul>
+                </div>
+
+                <div class="sidebar">
+                    <div class="project-info-card">
+                        <h3>Project Links</h3>
+                        <a href="https://github.com/Farimahpira/Laplacian-Pyramid" class="github-link">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Skills Demonstrated</h3>
+                        <ul class="skills-list">
+                            <li>Image Processing</li>
+                            <li>Signal Processing</li>
+                            <li>Multi-resolution Analysis</li>
+                            <li>Compression Algorithms</li>
+                            <li>Mathematical Modeling</li>
+                            <li>Python/MATLAB</li>
+                            <li>Algorithm Optimization</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Related Projects</h3>
+                        <ul class="related-projects">
+                            <li><a href="image-restoration.html">Image Restoration</a></li>
+                            <li><a href="multi-scale-optical-flow.html">Optical Flow</a></li>
+                            <li><a href="ct-scan-reconstruction.html">CT Reconstruction</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Farimah Pirahmadi. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

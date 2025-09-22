@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Cloud Data Science - Farimah Pirahmadi</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Farimah Pirahmadi</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / Word Cloud Analysis
+            </div>
+            <h1 class="project-title">Word Cloud & Text Analytics Platform</h1>
+            <div class="project-meta">
+                <span class="meta-item"><i class="fas fa-calendar"></i> 2023-2024</span>
+                <span class="meta-item"><i class="fas fa-code"></i> Python, NLP, D3.js</span>
+                <span class="meta-item"><i class="fas fa-cloud"></i> Data Science & Visualization</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <h2>Project Overview</h2>
+                    <p>
+                        This comprehensive text analytics platform combines natural language processing with advanced 
+                        visualization techniques to extract insights from large text corpora. The system features 
+                        dynamic word cloud generation, sentiment analysis, topic modeling, and interactive dashboards 
+                        for exploring textual data patterns, making it ideal for social media analytics, document 
+                        analysis, and customer feedback processing.
+                    </p>
+
+                    <h2>Key Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-cloud fa-2x"></i>
+                            <h3>Dynamic Word Clouds</h3>
+                            <p>Interactive visualizations with custom shapes and themes</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-comments fa-2x"></i>
+                            <h3>Sentiment Analysis</h3>
+                            <p>Multi-lingual emotion detection and polarity scoring</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-tags fa-2x"></i>
+                            <h3>Topic Modeling</h3>
+                            <p>LDA and BERT-based topic extraction</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-chart-line fa-2x"></i>
+                            <h3>Real-time Analytics</h3>
+                            <p>Stream processing for live text data analysis</p>
+                        </div>
+                    </div>
+
+                    <h2>Technical Implementation</h2>
+                    <h3>1. Text Processing Pipeline</h3>
+                    <p>
+                        Sophisticated NLP pipeline for text preparation and analysis:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Multi-language tokenization with spaCy and NLTK</li>
+                        <li>Advanced stemming and lemmatization algorithms</li>
+                        <li>Named Entity Recognition (NER) for context extraction</li>
+                        <li>Custom stopword lists with domain-specific filtering</li>
+                    </ul>
+
+                    <h3>2. Word Cloud Generation</h3>
+                    <p>
+                        Advanced visualization engine with customization options:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>TF-IDF weighting for meaningful word sizing</li>
+                        <li>Custom shape masks and color schemes</li>
+                        <li>Interactive tooltips with word statistics</li>
+                        <li>Export capabilities in SVG and high-resolution formats</li>
+                    </ul>
+
+                    <h3>3. Sentiment & Emotion Analysis</h3>
+                    <p>
+                        Deep learning models for nuanced text understanding:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>VADER sentiment analysis for social media text</li>
+                        <li>BERT fine-tuned for emotion classification</li>
+                        <li>Aspect-based sentiment for product reviews</li>
+                        <li>Sarcasm and irony detection modules</li>
+                    </ul>
+
+                    <h3>4. Topic Modeling & Clustering</h3>
+                    <p>
+                        Unsupervised learning for thematic analysis:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Latent Dirichlet Allocation (LDA) with optimization</li>
+                        <li>BERTopic for transformer-based topic modeling</li>
+                        <li>Hierarchical clustering for document organization</li>
+                        <li>Dynamic topic tracking over time periods</li>
+                    </ul>
+
+                    <h2>Results & Performance</h2>
+                    <div class="results-section">
+                        <div class="result-card">
+                            <h4>Processing Speed</h4>
+                            <p>100K documents/hour with parallel processing</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Sentiment Accuracy</h4>
+                            <p>91% F1-score on benchmark datasets</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Topic Coherence</h4>
+                            <p>0.72 coherence score for extracted topics</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Visualization Response</h4>
+                            <p>< 2s generation time for complex word clouds</p>
+                        </div>
+                    </div>
+
+                    <h2>Technologies Used</h2>
+                    <div class="tech-stack">
+                        <span class="tech-item">Python</span>
+                        <span class="tech-item">NLTK/spaCy</span>
+                        <span class="tech-item">Transformers</span>
+                        <span class="tech-item">D3.js</span>
+                        <span class="tech-item">Plotly</span>
+                        <span class="tech-item">FastAPI</span>
+                        <span class="tech-item">Redis</span>
+                        <span class="tech-item">Docker</span>
+                    </div>
+
+                    <h2>Applications & Use Cases</h2>
+                    <ul class="enhancement-list">
+                        <li>Social media monitoring and brand analytics</li>
+                        <li>Customer feedback analysis and insights</li>
+                        <li>Academic literature review visualization</li>
+                        <li>News article clustering and trend detection</li>
+                        <li>Resume screening and skill extraction</li>
+                    </ul>
+                </div>
+
+                <div class="sidebar">
+                    <div class="project-info-card">
+                        <h3>Project Links</h3>
+                        <a href="https://github.com/Farimahpira/Word-Cloud-Analytics" class="github-link">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Skills Demonstrated</h3>
+                        <ul class="skills-list">
+                            <li>Natural Language Processing</li>
+                            <li>Data Visualization</li>
+                            <li>Text Mining</li>
+                            <li>Machine Learning</li>
+                            <li>Web Development</li>
+                            <li>API Design</li>
+                            <li>Data Analytics</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Related Projects</h3>
+                        <ul class="related-projects">
+                            <li><a href="machine-learning-classification.html">ML Classification</a></li>
+                            <li><a href="vision-intelligence.html">Vision Intelligence</a></li>
+                            <li><a href="neural-networks-rl.html">Neural Networks</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Farimah Pirahmadi. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

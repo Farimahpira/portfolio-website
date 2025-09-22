@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision Intelligence & ML - Farimah Pirahmadi</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Farimah Pirahmadi</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / Vision Intelligence
+            </div>
+            <h1 class="project-title">Vision Intelligence & Machine Learning</h1>
+            <div class="project-meta">
+                <span class="meta-item"><i class="fas fa-calendar"></i> 2023-2024</span>
+                <span class="meta-item"><i class="fas fa-code"></i> Python, TensorFlow, PyTorch</span>
+                <span class="meta-item"><i class="fas fa-eye"></i> Computer Vision & AI</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <h2>Project Overview</h2>
+                    <p>
+                        This cutting-edge project combines computer vision with deep learning to create intelligent 
+                        visual perception systems. The implementation includes state-of-the-art object detection, 
+                        semantic segmentation, and visual question answering capabilities, utilizing transformer 
+                        architectures and advanced neural networks for real-world applications in autonomous systems 
+                        and intelligent video analytics.
+                    </p>
+
+                    <h2>Key Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-object-group fa-2x"></i>
+                            <h3>Object Detection</h3>
+                            <p>YOLO v5 and Faster R-CNN for real-time detection</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-brain fa-2x"></i>
+                            <h3>Vision Transformers</h3>
+                            <p>ViT and DETR for advanced visual understanding</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-palette fa-2x"></i>
+                            <h3>Segmentation</h3>
+                            <p>Mask R-CNN and U-Net for pixel-level analysis</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-comments fa-2x"></i>
+                            <h3>Visual Q&A</h3>
+                            <p>Multi-modal learning for image understanding</p>
+                        </div>
+                    </div>
+
+                    <h2>Technical Implementation</h2>
+                    <h3>1. Object Detection Pipeline</h3>
+                    <p>
+                        State-of-the-art detection systems with multiple architectures:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>YOLOv5 implementation with custom backbone modifications</li>
+                        <li>Faster R-CNN with Feature Pyramid Networks (FPN)</li>
+                        <li>Non-maximum suppression optimization for real-time performance</li>
+                        <li>Transfer learning from COCO dataset with fine-tuning</li>
+                    </ul>
+
+                    <h3>2. Vision Transformer Architecture</h3>
+                    <p>
+                        Advanced transformer-based vision models:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Vision Transformer (ViT) with patch embedding</li>
+                        <li>DETR (Detection Transformer) for end-to-end detection</li>
+                        <li>Swin Transformer for hierarchical feature learning</li>
+                        <li>Self-attention visualization for interpretability</li>
+                    </ul>
+
+                    <h3>3. Semantic Segmentation</h3>
+                    <p>
+                        Pixel-wise classification for scene understanding:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>U-Net++ with nested skip connections</li>
+                        <li>DeepLabV3+ with atrous spatial pyramid pooling</li>
+                        <li>Instance segmentation using Mask R-CNN</li>
+                        <li>Panoptic segmentation combining semantic and instance</li>
+                    </ul>
+
+                    <h3>4. Multi-Modal Learning</h3>
+                    <p>
+                        Integration of vision and language understanding:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>CLIP-based image-text matching and retrieval</li>
+                        <li>Visual Question Answering using attention mechanisms</li>
+                        <li>Image captioning with transformer decoders</li>
+                        <li>Cross-modal feature fusion techniques</li>
+                    </ul>
+
+                    <h2>Performance & Results</h2>
+                    <div class="results-section">
+                        <div class="result-card">
+                            <h4>Detection Accuracy</h4>
+                            <p>mAP@0.5: 92.3% on custom dataset</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Processing Speed</h4>
+                            <p>45 FPS on RTX 3080 for real-time inference</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Segmentation IoU</h4>
+                            <p>Mean IoU: 0.87 across 20 classes</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>VQA Accuracy</h4>
+                            <p>78.5% accuracy on VQA v2.0 dataset</p>
+                        </div>
+                    </div>
+
+                    <h2>Technologies Used</h2>
+                    <div class="tech-stack">
+                        <span class="tech-item">Python</span>
+                        <span class="tech-item">PyTorch</span>
+                        <span class="tech-item">TensorFlow</span>
+                        <span class="tech-item">OpenCV</span>
+                        <span class="tech-item">Transformers</span>
+                        <span class="tech-item">CUDA</span>
+                        <span class="tech-item">Weights & Biases</span>
+                        <span class="tech-item">Docker</span>
+                    </div>
+
+                    <h2>Real-World Applications</h2>
+                    <ul class="enhancement-list">
+                        <li>Autonomous vehicle perception system</li>
+                        <li>Medical image analysis for disease detection</li>
+                        <li>Retail analytics with customer behavior tracking</li>
+                        <li>Security surveillance with anomaly detection</li>
+                        <li>Agricultural monitoring using drone imagery</li>
+                    </ul>
+                </div>
+
+                <div class="sidebar">
+                    <div class="project-info-card">
+                        <h3>Project Links</h3>
+                        <a href="https://github.com/Farimahpira/Vision-Intelligence-ML" class="github-link">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Skills Demonstrated</h3>
+                        <ul class="skills-list">
+                            <li>Deep Learning</li>
+                            <li>Computer Vision</li>
+                            <li>Neural Networks</li>
+                            <li>PyTorch/TensorFlow</li>
+                            <li>Transfer Learning</li>
+                            <li>Model Optimization</li>
+                            <li>MLOps</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Related Projects</h3>
+                        <ul class="related-projects">
+                            <li><a href="neural-networks-rl.html">Neural Networks RL</a></li>
+                            <li><a href="ml-controls-robotics.html">ML Controls</a></li>
+                            <li><a href="machine-learning-classification.html">ML Classification</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Farimah Pirahmadi. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

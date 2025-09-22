@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farimah Pirahmadi - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Farimah Pirahmadi</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Hi, I'm Farimah Pirahmadi</h1>
+                <p class="hero-subtitle">Machine Learning Engineer & Computer Vision Specialist</p>
+                <p class="hero-description">
+                    Passionate about developing innovative solutions in AI, robotics, and signal processing. 
+                    Experienced in neural networks, computer vision, and embedded systems.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a versatile engineer with expertise spanning machine learning, computer vision, 
+                        robotics, and signal processing. My project portfolio demonstrates proficiency in 
+                        various programming languages including Python, MATLAB, C/C++, Java, and Verilog HDL.
+                    </p>
+                    <div class="skills">
+                        <h3>Technical Skills</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">Computer Vision</span>
+                            <span class="tag">Neural Networks</span>
+                            <span class="tag">Robotics</span>
+                            <span class="tag">Signal Processing</span>
+                            <span class="tag">Image Processing</span>
+                            <span class="tag">FPGA Design</span>
+                            <span class="tag">Embedded Systems</span>
+                        </div>
+                        <h3>Programming Languages</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">MATLAB</span>
+                            <span class="tag">C/C++</span>
+                            <span class="tag">Java</span>
+                            <span class="tag">Verilog HDL</span>
+                            <span class="tag">MIPS Assembly</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            
+            <!-- Project Categories -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                <button class="filter-btn" data-filter="cv">Computer Vision</button>
+                <button class="filter-btn" data-filter="robotics">Robotics</button>
+                <button class="filter-btn" data-filter="signal">Signal Processing</button>
+                <button class="filter-btn" data-filter="systems">Systems</button>
+            </div>
+
+            <!-- Project Grid -->
+            <div class="project-grid">
+                <!-- ML Controls Robotics -->
+                <div class="project-card" data-category="ml robotics cv">
+                    <div class="project-image">
+                        <i class="fas fa-robot fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>ML Controls & Robotics</h3>
+                        <p>Comprehensive robotics project featuring self-driving vehicle lane detection, face detection, robot arm kinematics, and swarm robotics control.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MATLAB</span>
+                            <span class="tech-tag">Computer Vision</span>
+                            <span class="tech-tag">Robotics</span>
+                        </div>
+                        <a href="projects/ml-controls-robotics.html" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- Neural Networks RL -->
+                <div class="project-card" data-category="ml">
+                    <div class="project-image">
+                        <i class="fas fa-brain fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Neural Networks Reinforcement Learning</h3>
+                        <p>Implementation of neural network-based reinforcement learning system with forward/backward propagation and state prediction.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MATLAB</span>
+                            <span class="tech-tag">Neural Networks</span>
+                            <span class="tech-tag">RL</span>
+                        </div>
+                        <a href="projects/neural-networks-rl.html" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- CT Scan Reconstruction -->
+                <div class="project-card" data-category="signal cv">
+                    <div class="project-image">
+                        <i class="fas fa-x-ray fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>CT Scan Reconstruction</h3>
+                        <p>Medical imaging reconstruction using multiple algorithms including filtered back projection and algebraic reconstruction techniques.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MATLAB</span>
+                            <span class="tech-tag">Medical Imaging</span>
+                            <span class="tech-tag">Signal Processing</span>
+                        </div>
+                        <a href="projects/ct-scan-reconstruction.html" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- Image Restoration -->
+                <div class="project-card" data-category="cv signal">
+                    <div class="project-image">
+                        <i class="fas fa-image fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Advanced Image Restoration</h3>
+                        <p>Sophisticated image restoration techniques including bilateral filtering, anisotropic diffusion, and Wiener filtering.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MATLAB</span>
+                            <span class="tech-tag">Image Processing</span>
+                            <span class="tech-tag">Computer Vision</span>
+                        </div>
+                        <a href="projects/image-restoration.html" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- Multi-scale Optical Flow -->
+                <div class="project-card" data-category="cv">
+                    <div class="project-image">
+                        <i class="fas fa-video fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Multi-scale Optical Flow</h3>
+                        <p>Hierarchical optical flow estimation for motion tracking in videos using pyramidal Lucas-Kanade algorithm.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MATLAB</span>
+                            <span class="tech-tag">Computer Vision</span>
+                            <span class="tech-tag">Motion Tracking</span>
+                        </div>
+                        <a href="projects/multi-scale-optical-flow.html" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- Machine Learning Classification -->
+                <div class="project-card" data-category="ml">
+                    <div class="project-image">
+                        <i class="fas fa-chart-scatter fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Machine Learning Classification</h3>
+                        <p>Various classification algorithms including Gaussian classifiers, PCA, and clustering for pattern recognition.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MATLAB</span>
+                            <span class="tech-tag">Machine Learning</span>
+                            <span class="tech-tag">PCA</span>
+                        </div>
+                        <a href="projects/machine-learning-classification.html" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- LPC Audio Compression -->
+                <div class="project-card" data-category="signal">
+                    <div class="project-image">
+                        <i class="fas fa-music fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>LPC Audio Compression</h3>
+                        <p>Linear Predictive Coding implementation for efficient audio compression with adaptive quantization.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MATLAB</span>
+                            <span class="tech-tag">DSP</span>
+                            <span class="tech-tag">Audio Processing</span>
+                        </div>
+                        <a href="projects/lpc-audio-compression.html" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- GPS System -->
+                <div class="project-card" data-category="signal systems">
+                    <div class="project-image">
+                        <i class="fas fa-satellite fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>GPS Positioning System</h3>
+                        <p>GPS positioning algorithms with comprehensive error analysis and noise handling techniques.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MATLAB</span>
+                            <span class="tech-tag">Navigation</span>
+                            <span class="tech-tag">Signal Processing</span>
+                        </div>
+                        <a href="projects/gps.html" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- Data Structures -->
+                <div class="project-card" data-category="systems">
+                    <div class="project-image">
+                        <i class="fas fa-sitemap fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Data Structure Implementations</h3>
+                        <p>Comprehensive collection of data structures including stacks, linked lists, hash tables, and binary trees in C/Java.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">C</span>
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Data Structures</span>
+                        </div>
+                        <a href="projects/data-structures.html" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- Verilog FPGA -->
+                <div class="project-card" data-category="systems">
+                    <div class="project-image">
+                        <i class="fas fa-microchip fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Verilog HDL FPGA Projects</h3>
+                        <p>Hardware design implementations using Verilog HDL for FPGA deployment, featuring digital circuit designs.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Verilog</span>
+                            <span class="tech-tag">FPGA</span>
+                            <span class="tech-tag">Digital Design</span>
+                        </div>
+                        <a href="projects/verilog-fpga.html" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- Laplacian Pyramid -->
+                <div class="project-card" data-category="cv signal">
+                    <div class="project-image">
+                        <i class="fas fa-layer-group fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Laplacian Pyramid Image Encoding</h3>
+                        <p>Advanced image compression using Laplacian pyramids with quantization strategies and performance analysis.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MATLAB</span>
+                            <span class="tech-tag">Image Processing</span>
+                            <span class="tech-tag">Compression</span>
+                        </div>
+                        <a href="projects/laplacian-pyramid.html" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- MIPS Assembly -->
+                <div class="project-card" data-category="systems">
+                    <div class="project-image">
+                        <i class="fas fa-code fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>MIPS Assembly Merge Sort</h3>
+                        <p>Low-level implementation of merge sort algorithm with linked list manipulation in MIPS assembly language.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MIPS Assembly</span>
+                            <span class="tech-tag">Algorithms</span>
+                        </div>
+                        <a href="projects/mips-assembly.html" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- Vision Intelligence -->
+                <div class="project-card" data-category="cv">
+                    <div class="project-image">
+                        <i class="fas fa-camera fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Vision Intelligence & ML</h3>
+                        <p>Computer vision project implementing camera calibration and dolly zoom effects with 3D transformations.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MATLAB</span>
+                            <span class="tech-tag">Computer Vision</span>
+                            <span class="tech-tag">3D Graphics</span>
+                        </div>
+                        <a href="projects/vision-intelligence.html" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- Word Cloud -->
+                <div class="project-card" data-category="ml">
+                    <div class="project-image">
+                        <i class="fas fa-cloud fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Word Cloud Data Science</h3>
+                        <p>Text analysis and visualization project generating word frequency statistics from literary texts.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Text Processing</span>
+                            <span class="tech-tag">Data Visualization</span>
+                        </div>
+                        <a href="projects/word-cloud.html" class="project-link">View Details →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p>I'm always interested in new opportunities and collaborations. Feel free to reach out!</p>
+                <div class="contact-links">
+                    <a href="mailto:pirafarim@gmail.com" class="contact-link">
+                        <i class="fas fa-envelope"></i> pirafarim@gmail.com
+                    </a>
+                    <a href="https://github.com/Farimahpira" class="contact-link">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Farimah Pirahmadi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

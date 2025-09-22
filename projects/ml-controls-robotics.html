@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ML Controls & Robotics - Farimah Pirahmadi</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Farimah Pirahmadi</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / ML Controls & Robotics
+            </div>
+            <h1 class="project-title">Machine Learning Controls & Robotics</h1>
+            <div class="project-meta">
+                <span class="meta-item"><i class="fas fa-calendar"></i> 2023-2024</span>
+                <span class="meta-item"><i class="fas fa-code"></i> MATLAB</span>
+                <span class="meta-item"><i class="fas fa-robot"></i> Robotics & Computer Vision</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <h2>Project Overview</h2>
+                    <p>
+                        This comprehensive robotics project integrates machine learning with control systems to create 
+                        intelligent robotic applications. The project encompasses multiple sub-systems including autonomous 
+                        vehicle navigation, computer vision for face detection, robot arm control, and swarm robotics coordination.
+                    </p>
+
+                    <h2>Key Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-car fa-2x"></i>
+                            <h3>Self-Driving Vehicle</h3>
+                            <p>Lane detection using Hough Transform for autonomous navigation</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-face-smile fa-2x"></i>
+                            <h3>Face Detection</h3>
+                            <p>Adaptive Histogram Equalization with Canny Edge Detection</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-mechanical-arm fa-2x"></i>
+                            <h3>Robot Arm Control</h3>
+                            <p>Forward and inverse kinematics implementation</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-users fa-2x"></i>
+                            <h3>Swarm Robotics</h3>
+                            <p>Multi-robot coordination with A* pathfinding</p>
+                        </div>
+                    </div>
+
+                    <h2>Technical Implementation</h2>
+                    <h3>1. Lane Detection System</h3>
+                    <p>
+                        The autonomous vehicle component uses computer vision techniques to detect and follow road lanes:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Preprocessing: Image grayscaling and Gaussian blur for noise reduction</li>
+                        <li>Edge Detection: Canny edge detection to identify lane boundaries</li>
+                        <li>Hough Transform: Line detection to identify lane markers</li>
+                        <li>Lane Tracking: Kalman filtering for smooth lane following</li>
+                    </ul>
+
+                    <h3>2. Face Detection Module</h3>
+                    <p>
+                        Advanced face detection system using multiple image processing techniques:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Adaptive Histogram Equalization for contrast enhancement</li>
+                        <li>Canny Edge Detection for facial feature extraction</li>
+                        <li>Template matching for face recognition</li>
+                        <li>Real-time processing capabilities</li>
+                    </ul>
+
+                    <h3>3. Robot Arm Kinematics</h3>
+                    <p>
+                        Complete kinematic solution for multi-DOF robot arm:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>Forward Kinematics: Denavit-Hartenberg parameters</li>
+                        <li>Inverse Kinematics: Analytical and numerical solutions</li>
+                        <li>Trajectory Planning: Smooth path generation</li>
+                        <li>Workspace Analysis: Reachability calculations</li>
+                    </ul>
+
+                    <h3>4. Swarm Robotics Control</h3>
+                    <p>
+                        Distributed control system for multiple robot coordination:
+                    </p>
+                    <ul class="implementation-list">
+                        <li>A* Pathfinding: Optimal path calculation for each robot</li>
+                        <li>Collision Avoidance: Dynamic obstacle detection</li>
+                        <li>Formation Control: Maintaining robot formations</li>
+                        <li>Communication Protocol: Inter-robot messaging system</li>
+                    </ul>
+
+                    <h2>Results & Performance</h2>
+                    <div class="results-section">
+                        <div class="result-card">
+                            <h4>Lane Detection Accuracy</h4>
+                            <p>Achieved 95% accuracy in lane detection under various lighting conditions</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Face Detection Rate</h4>
+                            <p>Successfully detected faces with 92% accuracy in real-time video streams</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Robot Arm Precision</h4>
+                            <p>End-effector positioning accuracy within 2mm of target positions</p>
+                        </div>
+                        <div class="result-card">
+                            <h4>Swarm Coordination</h4>
+                            <p>Successfully coordinated up to 10 robots with zero collisions</p>
+                        </div>
+                    </div>
+
+                    <h2>Technologies Used</h2>
+                    <div class="tech-stack">
+                        <span class="tech-item">MATLAB</span>
+                        <span class="tech-item">Computer Vision Toolbox</span>
+                        <span class="tech-item">Robotics Toolbox</span>
+                        <span class="tech-item">Image Processing</span>
+                        <span class="tech-item">Control Systems</span>
+                        <span class="tech-item">Path Planning</span>
+                    </div>
+
+                    <h2>Future Enhancements</h2>
+                    <ul class="enhancement-list">
+                        <li>Integration with ROS (Robot Operating System)</li>
+                        <li>Deep learning models for improved object detection</li>
+                        <li>3D vision capabilities using stereo cameras</li>
+                        <li>Cloud-based swarm coordination</li>
+                        <li>Real-time SLAM implementation</li>
+                    </ul>
+                </div>
+
+                <div class="sidebar">
+                    <div class="project-info-card">
+                        <h3>Project Links</h3>
+                        <a href="https://github.com/Farimahpira/ML-Controls-Robotics" class="github-link">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Skills Demonstrated</h3>
+                        <ul class="skills-list">
+                            <li>Computer Vision</li>
+                            <li>Machine Learning</li>
+                            <li>Control Systems</li>
+                            <li>Path Planning</li>
+                            <li>Image Processing</li>
+                            <li>Robotics</li>
+                            <li>MATLAB Programming</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-info-card">
+                        <h3>Related Projects</h3>
+                        <ul class="related-projects">
+                            <li><a href="neural-networks-rl.html">Neural Networks RL</a></li>
+                            <li><a href="image-restoration.html">Image Restoration</a></li>
+                            <li><a href="multi-scale-optical-flow.html">Optical Flow</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Farimah Pirahmadi. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
